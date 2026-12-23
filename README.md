@@ -1,154 +1,71 @@
-![img](img/code.gif)
+<a href="https://abderemaneattoumani.github.io/trou-noir/"><img src="img/trou-noir.gif" width="100%" alt="A black hole and its glowing disc, bending the starlight around it"></a>
 
-<br>
+<p align="center"><sub>I didn't film this one. I coded it: every ray of light follows Einstein's equations. <a href="https://abderemaneattoumani.github.io/trou-noir/">Click to bend the light yourself.</a></sub></p>
 
-```markdown
-😋 Just a simple coder
-```
+# Hi, I'm Abdérémane
 
-<p align="left"> 
- <img src="https://komarev.com/ghpvc/?username=abderemaneattoumani&style=for-the-badge&color=808fff" width="180px" height="29.4px"><br>
+I'm the kind of person who sees a blinking light on a switch and wants to know who is talking to whom.
 
-<br>
-<div id="toc">
-  <ul align="left" style="list-style: none">
-    <summary>
-      <h1>
-        👋 Hi, I'm Abderemane Attoumani
-      </h1>
-    </summary>
-  </ul>
-</div>
+By day, I study networks and servers in Nantes, France (BTS SIO, SISR option). By night, I train small AIs, break my own virtual network to see how attacks look from the inside, and draw black holes in a browser.
 
-<h2 align="left"><b>😐 About me:</b></h2>
+<img src="https://komarev.com/ghpvc/?username=abderemaneattoumani&style=flat-square&color=c8763a&label=visitors" alt="Profile views">
 
-- 🎓 I'm a **BTS SIO, SISR Option** student *(Higher National Certificate in IT — Networks & Infrastructure)*
+## About me
 
-- 🔥 Currently building **[EpiSight — Epidemiological Dashboard](https://episight.streamlit.app)** 🦠
+- 🎓 Second-year **BTS SIO SISR** student: systems, networks and security
+- 💼 Looking for a **work-study position from September 2027**, in Nantes or Paris
+- 🛡️ I attacked my own lab, captured **3.1 million packets**, then taught an AI to spot the intruder
+- 🧠 AI isn't on my curriculum. That never stopped me
+- 🔍 I publish my error rates too: a model that is "always right" is a model nobody has tested
+- 🌐 Everything is on my portfolio: **[abderemaneattoumani.vercel.app](https://abderemaneattoumani.vercel.app)**
 
-- 🤖 Deeply into **`AI`**, **`Machine Learning`** & **`Data Analysis`** — not in my curriculum but can't stop thinking and learning it
+## What I work with
 
-- 🌱 Currently exploring **`Cybersecurity`**, **`Python`**, **`Data Science`** & **`Neural Networks`**
+**Servers and networks**
 
-- ⚡ Fun fact: **My BTS is about networks but my some of my projects are about `AI`** 
+<img src="https://skillicons.dev/icons?i=linux,windows,docker,grafana,bash,powershell,kali" height="44" alt="Linux, Windows Server, Docker, Grafana, Bash, PowerShell, Kali Linux">
 
-- 📫 Find me: **`GitHub`**, **`LinkedIn`** 
+Also Active Directory, GPO, Cisco, VLAN, pfSense, GLPI, VMware, VirtualBox, Nmap and Wireshark.
 
-- 🌐 My portfolio: [click click ✨](https://abderemaneattoumani.vercel.app)
+**Data and AI**
 
-<br>
-  
- **<h2 align="left">🛠️ Skills & Stacks</h2>**
-<table style="width: 100%; border: 0px solid white;">
-  <tr>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=javascript" height="40" alt="JavaScript" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=typescript" height="40" alt="TypeScript" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=php" height="40" alt="Php" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" />
-    </td>
- </tr>
-  <tr>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="Next.js" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="Tailwind CSS" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=bootstrap" height="40" alt="Bootstrap" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=webpack" height="40" alt="Webpack" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=bash" height="40" alt="Bash" />
-    </td>
-  </tr>
- <tr>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
-    </td>
-   <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" />
-    </td>
-   <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=figma" height="40" alt="Figma" />
-    </td>
-   <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=windows" height="40" alt="Windows 11" />
-    </td>
-   <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=ubuntu" height="40" alt="Ubuntu" />
-    </td>
- </tr>
- <tr>  
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VSCode" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=pycharm" height="40" alt="PyCharm" />
-    </td>
-  <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=webstorm" height="40" alt="Webstorm" />
-    </td>
-    <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=phpstorm" height="40" alt="PhpStorm" />
-    </td>
-   <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=robloxstudio" height="40" alt="Roblox Studio" />
-    </td>
-   <td style="text-align: center; border: 0px; padding: 12px;">
-      <img src="https://skillicons.dev/icons?i=obsidian" height="40" alt="Obsidian" />
-    </td>
-  </tr>
-  
-</table>
+<img src="https://skillicons.dev/icons?i=python,sklearn,mysql" height="44" alt="Python, scikit-learn, MySQL">
 
-<details>
- <summary>
- <h2><b>🗃️ Current Projects</b></h2></summary>
+Also pandas, SQL, Plotly and Streamlit.
 
- - **🦠 [**EpiSight**](https://episight.streamlit.app) :** Interactive `epidemiological dashboard` analyzing **38.6M COVID-19 cases** across France — featuring official SPF indicators, automatic `wave detection`, and a 7-day `Prophet (Meta)` forecasting model trained on 1,141 days of real public health data.
+**Web**
 
-- **🔐 [Password Analyzer AI](https://abderemaneattoumani.github.io/Password_Analyzer) :** ML-powered `password strength` classifier trained on **50K real passwords** — Gradient Boosting, 14 extracted features & automated `PDF report` generation.
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,php" height="44" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, PHP">
 
-- **🛡️ [AI Network Intrusion Detector](https://github.com/abderemaneattoumani/ids-reseau-ia) :** `Random Forest` model detecting network intrusions with **99.90% accuracy** across **3.1M analyzed packets**.
+**Every day**
 
-- **🌐 [Portfolio](https://abderemaneattoumani.vercel.app) :** Personal `portfolio` built during my web development apprenticeship — HTML5, Tailwind CSS, JavaScript & PHP.
+<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,pycharm,obsidian" height="44" alt="Git, GitHub, Vercel, VS Code, PyCharm, Obsidian">
 
-- **✅ [Task Flow](https://abderemaneattoumani.github.io/task_flow) :** Modern `to-do list` with task management and `localStorage` persistence — HTML5, Tailwind CSS & JavaScript.
+## Projects you can open right now
 
-- **💍 [L'Atelier d'Ayssa](https://abderemaneattoumani.github.io/Atelier-Ayssa) :** Showcase `landing page` for a jewelry workshop — home, menu & product presentation sections.
+### Keeping a company running
 
-- **🧠 [Interactive Quiz](https://abderemaneattoumani.github.io/Interactive-Quiz) :** Interactive `quiz app` built with HTML5, Tailwind CSS, JavaScript & PHP backend.
+| Project | What it does |
+| --- | --- |
+| **[One-click arrival](https://abderemaneattoumani.github.io/arrivee-en-un-clic/)** | A new colleague arrives: account, access rights and ticket are ready in one click. Active Directory, PowerShell, GLPI |
+| **[NetForge](https://abderemaneattoumani.github.io/netforge/)** | Describe a company in one sentence. It draws the network, tests it and writes the configurations |
+| **[Server traffic info](https://abderemaneattoumani.github.io/info-trafic-serveur/)** | A server breaks down. An AI reads the logs and shows the fault like a closed metro station |
+| **[Intrusion detector](https://abderemaneattoumani.github.io/ids-reseau-ia/)** | Drop in a Wireshark capture, see which machines are attacking |
 
-- **🌤️ [Weather App](https://abderemaneattoumani.github.io/WeatherApp) :** Real-time `weather application` using OpenWeather API with an interactive map — responsive & mobile-first.
+### Security, data and curiosity
 
-- **🔑 [Secure Password Generator](https://abderemaneattoumani.github.io/PasswordGenerator) :** `Password generator` with customizable criteria and real-time `strength checker`.
-</details>
+| Project | What it does |
+| --- | --- |
+| **[Password Analyzer](https://abderemaneattoumani.github.io/Password_Analyzer/)** | An AI that learned from 14 million leaked passwords tries to guess yours, without it leaving the page |
+| **[Password generator](https://abderemaneattoumani.github.io/PasswordGenerator/)** | Drawn at random on your device. The colour tells you how long it would hold |
+| **[EpiSight](https://episight.streamlit.app)** | Flu, Covid and bronchiolitis in France, with a four-week forecast |
+| **[Exoplanet hunter](https://abderemaneattoumani.github.io/chasseur-exoplanetes/)** | Find planets in real NASA data. My AI plays against you |
+| **[Black hole](https://abderemaneattoumani.github.io/trou-noir/)** | The one at the top of this page, with its mass and spin in your hands |
+| **[Éclaircie](https://abderemaneattoumani.github.io/eclaircie/)** | The weather, under the real sky of your city. Slide through the day and watch it change |
+| **[Task Flow](https://abderemaneattoumani.github.io/task_flow/)** | Type "exam Friday at 2 pm" in French, it understands. Works offline |
 
----
+## My contributions, eaten by a snake
 
-### 🐍 Contributions
 <div align="center">
-  <img src="https://raw.githubusercontent.com/abderemaneattoumani/abderemaneattoumani/output/snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/abderemaneattoumani/abderemaneattoumani/output/snake.svg" alt="A snake eating my GitHub contributions">
 </div>
